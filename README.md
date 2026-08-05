@@ -13,8 +13,8 @@
 - 🚀 Experiência com desenvolvimento web e projetos freelancer utilizando **React** e **TypeScript**.
 - 💡 Apaixonado por transformar protótipos em código limpo, reutilizável e escalável.
 - 🤝 Excelente comunicação, mentalidade colaborativa e foco em solução de problemas em equipe.
-- 📫 E-mail para contato: [luiz12359@gmail.com](mailto:luiz12359@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/luiz-de-lima](https://www.linkedin.com/in/luiz-de-lima-242621124/)
+- 📫 E-mail para contato: [llm.luizdelima@gmail.com](mailto:llm.luizdelima@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/luiz-de-lima](https://www.linkedin.com/in/luiz-de-lima/)
 
 ---
 
