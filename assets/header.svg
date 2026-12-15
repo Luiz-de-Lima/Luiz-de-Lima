@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="title">
+<title id="title">Luiz de Lima · Front-End Developer · React, Next.js, TypeScript</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#091221"/><stop offset="1" stop-color="#102a55"/></linearGradient>
+  <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#74e7ff"/><stop offset="1" stop-color="#3980fe"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#588ee3" opacity=".45"/></pattern>
+</defs>
+<rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+<path fill="url(#dots)" d="M688 5H1175V275H688Z"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+  <text x="60" y="67" fill="#82dcff" font-weight="bold" font-size="24" letter-spacing="4">FRONT-END DEVELOPER</text>
+  <text x="55" y="163" fill="#f8fbff" font-weight="bold" font-size="92" letter-spacing="-3">Luiz de Lima<tspan fill="#51bcff">.</tspan></text>
+  <text x="60" y="226" fill="#c4d7f2" font-size="32">React  ·  Next.js  ·  TypeScript</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <rect x="826" y="40" width="286" height="180" rx="20" stroke="#3468bd" stroke-width="3" transform="rotate(9 969 130)"/>
+  <rect x="777" y="55" width="286" height="180" rx="20" stroke="#4c99ff" stroke-width="3" fill="#0a1933"/>
+  <path d="M777 94H1063" stroke="#274571" stroke-width="2"/>
+  <path d="M804 75h1m16 0h1m16 0h1" stroke="#6baeff" stroke-width="9"/>
+  <path d="M872 134l-35 30 35 30m96-60 35 30-35 30m-33-73-30 86" stroke="url(#blue)" stroke-width="13"/>
+</g>
+</svg>
